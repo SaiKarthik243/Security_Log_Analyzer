@@ -1,0 +1,11 @@
+2026-08-24 09:10:12 INFO Login successful - User: admin - IP: 192.168.1.10
+2026-08-24 09:12:30 WARNING Failed login - User: admin - IP: 45.67.89.10
+2026-08-24 09:12:35 WARNING Failed login - User: admin - IP: 45.67.89.10
+2026-08-24 09:12:40 WARNING Failed login - User: admin - IP: 45.67.89.10
+2026-08-24 09:13:10 WARNING Failed login - User: admin - IP: 45.67.89.10
+2026-08-24 09:15:22 INFO Login successful - User: user1 - IP: 192.168.1.15
+2026-08-24 09:20:11 ERROR Unauthorized access attempt - User: unknown - IP: 103.45.67.89
+2026-08-24 09:21:03 INFO Login successful - User: user2 - IP: 192.168.1.20
+2026-08-24 09:25:45 WARNING Failed login - User: test - IP: 103.45.67.89
+2026-08-24 09:25:50 WARNING Failed login - User: test - IP: 103.45.67.89
+2026-08-24 09:26:01 WARNING Failed login - User: test - IP: 103.45.67.89
